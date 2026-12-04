@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets (NEVER commit real API keys)
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Build outputs & runtime data
+frontend/dist/
+backend/server/data/
+backend/data/
+*.tsbuildinfo
+.DS_Store
